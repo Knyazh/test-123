@@ -1,1 +1,16 @@
 test
+1 git status
+   2  git init
+   3 git remote add origin https://github.com/Knyazh/test-123.git
+   4 ls
+   5 cd .\src\
+   6 ls -ltr
+   7 ls
+   8 git add .\readme
+   9 git commit -m "add readme"
+  10 git push origin master
+  11 git checkout -b task/add-student-management
+  12 git add .
+  13 git add .
+  14 git commit -m "add project files"
+  15 git push origin task/add-student-management
